@@ -3,7 +3,7 @@
 ```sh
 # From the root directory
 
-python3 -m pip install --upgrade setuptools wheel
+python3 -m pip install --upgrade setuptools wheel twine
 
 python3 setup.py sdist bdist_wheel
 python3 -m twine upload  dist/*  
